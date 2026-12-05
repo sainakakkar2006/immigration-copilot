@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-04T06:48:02.483163+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-05T16:53:33.958209+00:00",
+  "count": 2,
   "sources": [
     "USCIS.gov",
     "DHS.gov",
@@ -8,5 +8,22 @@
     "State Department",
     "Federal Register"
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
+      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
+      "summary": "This rule updates the DHS practice for notifying the public of changes to travel authorization validity periods for travelers with approved travel authorization under the Visa Waiver Program (VWP)'s Electronic System for Travel Authorization (ESTA), which is administered by U.S. Customs and Border Protection (CBP). It provides that notice of any change to ESTA validity periods will be posted on the DHS VWP website. This change will allow DHS to announce updates more efficiently and expeditiously by removing the requirement to publish the change in the Federal Register and moving publication of",
+      "published": "2026-12-07",
+      "source": "Federal Register",
+      "doc_type": "Rule"
+    },
+    {
+      "title": "60-Day Notice of Proposed Information Collection: DS-5544, \u201cReport Visa Fraud\u201d Form",
+      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24739/60-day-notice-of-proposed-information-collection-ds-5544-report-visa-fraud-form",
+      "summary": "The Department of State is seeking Office of Management and Budget (OMB) approval for the information collection described below. In accordance with the Paperwork Reduction Act of 1995, we are requesting comments on this collection from all interested individuals and organizations. The purpose of this notice is to allow 60 days for public comment preceding submission of the collection to OMB.",
+      "published": "2026-12-07",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    }
+  ]
 }
