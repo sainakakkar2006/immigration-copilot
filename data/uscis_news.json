@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T23:11:49.038328+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-12T01:17:19.337907+00:00",
+  "count": 5,
   "sources": [
     "USCIS.gov",
     "DHS.gov",
@@ -9,6 +9,14 @@
     "Federal Register"
   ],
   "items": [
+    {
+      "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+      "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+      "summary": "The Department of Homeland Security (\"DHS\") is terminating the Family Reunification Parole (\"FRP\") programs implemented in 2007, 2014, and 2023 (\"programs\") for aliens from Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras, and their immediate family members. This Federal Register notice replaces and supersedes the Federal Register notice by the same title published on December 15, 2025. This notice provides context and guidance to the public regarding the termination of these programs, termination of parole for aliens paroled under the FRP programs, and revocation of employ",
+      "published": "2026-12-11",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
     {
       "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Certificate of Citizenship",
       "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24994/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
@@ -38,30 +46,6 @@
       "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24986/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
       "published": "2026-12-09",
-      "source": "Federal Register",
-      "doc_type": "Notice"
-    },
-    {
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Record of Abandonment of Lawful Permanent Resident Status",
-      "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24860/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
-      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the resp",
-      "published": "2026-12-08",
-      "source": "Federal Register",
-      "doc_type": "Notice"
-    },
-    {
-      "title": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
-      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
-      "summary": "This rule updates the DHS practice for notifying the public of changes to travel authorization validity periods for travelers with approved travel authorization under the Visa Waiver Program (VWP)'s Electronic System for Travel Authorization (ESTA), which is administered by U.S. Customs and Border Protection (CBP). It provides that notice of any change to ESTA validity periods will be posted on the DHS VWP website. This change will allow DHS to announce updates more efficiently and expeditiously by removing the requirement to publish the change in the Federal Register and moving publication of",
-      "published": "2026-12-07",
-      "source": "Federal Register",
-      "doc_type": "Rule"
-    },
-    {
-      "title": "60-Day Notice of Proposed Information Collection: DS-5544, \u201cReport Visa Fraud\u201d Form",
-      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24739/60-day-notice-of-proposed-information-collection-ds-5544-report-visa-fraud-form",
-      "summary": "The Department of State is seeking Office of Management and Budget (OMB) approval for the information collection described below. In accordance with the Paperwork Reduction Act of 1995, we are requesting comments on this collection from all interested individuals and organizations. The purpose of this notice is to allow 60 days for public comment preceding submission of the collection to OMB.",
-      "published": "2026-12-07",
       "source": "Federal Register",
       "doc_type": "Notice"
     }
