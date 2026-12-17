@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-16T03:33:05.977900+00:00",
-  "count": 1,
+  "fetched_at": "2026-12-17T14:56:39.547440+00:00",
+  "count": 3,
   "sources": [
     "USCIS.gov",
     "DHS.gov",
@@ -15,6 +15,22 @@
       "summary": "<p>President Donald J. Trump and his Administration are relentlessly delivering win after win for the American people. The Trump Administration has driven migrant deaths to record lows, cracked down on the birth tourism racket, and cut the bloated federal bureaucracy down to size \u2014 all while gas prices keep falling. Here are only a few [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/winning-on-every-front-president-trump-secures-the-border-drains-the-swamp-and-delivers-relief-at-the-pump/\">Winning on Every Front: President Trump Secures the Border, Drains the Swa",
       "published": "Mon, 14 Dec 2026 21:02:24 +0000",
       "source": "White House"
+    },
+    {
+      "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Petition for Alien Relative",
+      "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25582/agency-information-collection-activities-revision-of-a-currently-approved-collection-petition-for",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-16",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Immigration Public Charge Bond",
+      "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25540/agency-information-collection-activities-revision-of-a-currently-approved-collection-immigration",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed revision of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding the nature of the information collection, the categories of respondents, the estimated burden (i.e., the time, effort, and resources used by the respondents to respond), the estimated cost to the respo",
+      "published": "2026-12-16",
+      "source": "Federal Register",
+      "doc_type": "Notice"
     }
   ]
 }
