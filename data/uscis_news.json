@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-29T16:18:16.714817+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-31T16:05:44.897401+00:00",
+  "count": 11,
   "sources": [
     "USCIS.gov",
     "DHS.gov",
@@ -10,34 +10,92 @@
   ],
   "items": [
     {
-      "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
-      "link": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
-      "summary": "<p>President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against&#160;thousands of Somali nationals. While the Biden Administration overlooked serious screening and vetting failures, President Trump is taking action to remove Somali nationals who pose risks [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/\">Trump Administration Ends the Refugee Status of Somali National",
-      "published": "Sat, 19 Dec 2026 20:11:03 +0000",
-      "source": "White House"
-    },
-    {
-      "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
-      "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
-      "summary": "<p>PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS:\u00a0President Donald J. Trump is taking decisive action to protect American communities, confront national security threats, crack down on crime, and stop those exploiting American taxpayers and costing our country\u00a0billions\u00a0of dollars. Tonight, the State Department announced a sweeping action that sets the stage for the Department of [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/\">Fact Sheet: Trump Administratio",
-      "published": "Sat, 19 Dec 2026 02:12:18 +0000",
-      "source": "White House"
-    },
-    {
-      "title": "Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
-      "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26175/determination-pursuant-to-section-102-of-the-illegal-immigration-reform-and-immigrant-responsibility",
-      "summary": "The Secretary of Homeland Security has determined, pursuant to law, that it is necessary to waive certain laws, regulations, and other legal requirements in order to ensure the expeditious construction of barriers and roads in the vicinity of the international land border in the state of Arizona.",
-      "published": "2026-12-23",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Alien Fianc\u00e9(e)",
+      "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26610/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-31",
       "source": "Federal Register",
       "doc_type": "Notice"
     },
     {
-      "title": "Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
-      "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program",
-      "summary": "The Department of Homeland Security (DHS) is removing regulations related to the Irish Peace Process and Cultural Training Program, which was established on October 30, 1998 and expired on September 30, 2008.",
-      "published": "2026-12-22",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application To Preserve Residence for Naturalization",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26544/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
       "source": "Federal Register",
-      "doc_type": "Rule"
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Naturalization",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26543/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Request for Hearing on a Decision in Naturalization Proceedings Under Section 336",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26542/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Qualifying Family Member of a U-1 Nonimmigrant",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26541/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Suspension of Deportation or Special Rule Cancellation of Removal (NACARA)",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26540/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Action on an Approved Application or Petition",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26539/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Employment Authorization for Abused Nonimmigrant Spouse",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26535/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of Grounds of Inadmissibility Under Sections 245A or 210 of the Immigration and Nationality Act",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26533/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of the Foreign Residence Requirement of Section 212(e) of the Immigration and Nationality Act",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26532/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application by Refugee for Waiver of Inadmissibility Grounds",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26531/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "published": "2026-12-30",
+      "source": "Federal Register",
+      "doc_type": "Notice"
     }
   ]
 }
